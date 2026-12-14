@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @saninkiliyamannil
-- 👀 I’m interested in JS, React, Three.js, Python, Flask, AWS, Kubernetes, Git, Github
+- 👋 Hi, I’m Mohammed Sanin Kiliyamannil
+- 👀 I’m interested in JS, Three.js, Python, Flask, AWS, Kubernetes, Git, Github
 - 🌱 I’m currently working as a DevOps Engineering Trainee
 - 📫 You can reach me by mailing to me on saninkiliyamannil@gmail.com
 
